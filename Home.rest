@@ -1,13 +1,13 @@
 Once you have declared a variable you can assign values to it using the = operator. The variable on the left side of the = operator is assigned the value of the expression on the right side of the operator. For example:
 
-$x = $y * 10;
+`$x = $y * 10;`
 If you assign a value that does not match the type of the variable, the MEL interpreter will try to convert the value into the variables type.
 
 For example:
 
 // Declare the variables...
-float $foo;
-float $bar;
+`float $foo;`
+`float $bar;`
 int $baz;
 // Now assign values...
 $test = 5.4;
